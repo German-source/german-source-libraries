@@ -1,2 +1,2 @@
-# german-source-libraries
- All Libraries
+# Список библиотек Arduino
+ Список можно посмотреть в ```repositories.txt```.
